@@ -1,0 +1,595 @@
+[2026-03-25 13:50:35] [INFO] kaal: Loaded extension: cogs.afk
+[2026-03-25 13:50:35] [INFO] kaal: Loaded extension: cogs.antinuke
+[2026-03-25 13:50:35] [INFO] kaal: Loaded extension: cogs.automod
+[2026-03-25 13:50:35] [INFO] kaal: Loaded extension: cogs.autoresponder
+[2026-03-25 13:50:35] [INFO] kaal: Loaded extension: cogs.economy
+[2026-03-25 13:50:35] [ERROR] kaal: Failed to load extension: cogs.fun
+Traceback (most recent call last):
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 974, in _load_from_module_spec
+    await setup(self)
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\fun.py", line 247, in setup
+    await bot.add_cog(Fun(bot))
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 810, in add_cog
+    cog = await cog._inject(self, override=override, guild=guild, guilds=guilds)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\cog.py", line 729, in _inject
+    raise e
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\cog.py", line 720, in _inject
+    bot.add_command(command)
+    ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 264, in add_command
+    super().add_command(command)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\core.py", line 1391, in add_command
+    raise CommandRegistrationError(command.name)
+discord.ext.commands.errors.CommandRegistrationError: The command ping is already an existing command or alias.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\kaal.py", line 518, in load_all_cogs
+    await self.load_extension(ext)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 979, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.fun' raised an error: CommandRegistrationError: The command ping is already an existing command or alias.
+[2026-03-25 13:50:35] [INFO] kaal: Loaded extension: cogs.giveaways
+[2026-03-25 13:50:36] [ERROR] kaal: Failed to load extension: cogs.help
+Traceback (most recent call last):
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 974, in _load_from_module_spec
+    await setup(self)
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\help.py", line 545, in setup
+    await bot.add_cog(Help(bot))
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 810, in add_cog
+    cog = await cog._inject(self, override=override, guild=guild, guilds=guilds)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\cog.py", line 729, in _inject
+    raise e
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\cog.py", line 720, in _inject
+    bot.add_command(command)
+    ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 264, in add_command
+    super().add_command(command)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\core.py", line 1391, in add_command
+    raise CommandRegistrationError(command.name)
+discord.ext.commands.errors.CommandRegistrationError: The command help is already an existing command or alias.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\kaal.py", line 518, in load_all_cogs
+    await self.load_extension(ext)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 979, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.help' raised an error: CommandRegistrationError: The command help is already an existing command or alias.
+[2026-03-25 13:50:36] [INFO] kaal: Loaded extension: cogs.leveling
+[2026-03-25 13:50:36] [INFO] kaal: Loaded extension: cogs.logging_cog
+[2026-03-25 13:50:36] [INFO] kaal: Loaded extension: cogs.moderation
+[2026-03-25 13:50:38] [INFO] kaal: Loaded extension: cogs.music
+[2026-03-25 13:50:38] [INFO] kaal: Loaded extension: cogs.polls
+[2026-03-25 13:50:38] [INFO] kaal: Loaded extension: cogs.reaction_roles
+[2026-03-25 13:50:38] [INFO] kaal: Loaded extension: cogs.reminders
+[2026-03-25 13:50:39] [INFO] kaal: Loaded extension: cogs.tickets
+[2026-03-25 13:50:39] [ERROR] kaal: Failed to load extension: cogs.utility
+Traceback (most recent call last):
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 974, in _load_from_module_spec
+    await setup(self)
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\utility.py", line 180, in setup
+    await bot.add_cog(Utility(bot))
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 810, in add_cog
+    cog = await cog._inject(self, override=override, guild=guild, guilds=guilds)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\cog.py", line 729, in _inject
+    raise e
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\cog.py", line 720, in _inject
+    bot.add_command(command)
+    ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 264, in add_command
+    super().add_command(command)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\core.py", line 1391, in add_command
+    raise CommandRegistrationError(command.name)
+discord.ext.commands.errors.CommandRegistrationError: The command serverinfo is already an existing command or alias.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\kaal.py", line 518, in load_all_cogs
+    await self.load_extension(ext)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 979, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.utility' raised an error: CommandRegistrationError: The command serverinfo is already an existing command or alias.
+[2026-03-25 13:50:39] [INFO] kaal: Loaded extension: cogs.welcome
+[2026-03-25 13:50:43] [INFO] kaal: Synced 22 application commands
+[2026-03-25 13:50:44] [INFO] kaal: Bot ready as Kaal™#1891 in 6 guild(s)
+[2026-03-25 13:54:39] [INFO] kaal: Shutdown requested by keyboard interrupt
+[2026-03-25 13:55:20] [INFO] kaal: Loaded extension: cogs.afk
+[2026-03-25 13:55:20] [INFO] kaal: Loaded extension: cogs.antinuke
+[2026-03-25 13:55:20] [INFO] kaal: Loaded extension: cogs.automod
+[2026-03-25 13:55:20] [INFO] kaal: Loaded extension: cogs.autoresponder
+[2026-03-25 13:55:20] [INFO] kaal: Loaded extension: cogs.economy
+[2026-03-25 13:55:20] [INFO] kaal: Loaded extension: cogs.fun
+[2026-03-25 13:55:20] [INFO] kaal: Loaded extension: cogs.giveaways
+[2026-03-25 13:55:20] [INFO] kaal: Loaded extension: cogs.help
+[2026-03-25 13:55:20] [INFO] kaal: Loaded extension: cogs.leveling
+[2026-03-25 13:55:20] [INFO] kaal: Loaded extension: cogs.logging_cog
+[2026-03-25 13:55:20] [INFO] kaal: Loaded extension: cogs.moderation
+[2026-03-25 13:55:21] [INFO] kaal: Loaded extension: cogs.music
+[2026-03-25 13:55:21] [INFO] kaal: Loaded extension: cogs.polls
+[2026-03-25 13:55:22] [INFO] kaal: Loaded extension: cogs.reaction_roles
+[2026-03-25 13:55:22] [INFO] kaal: Loaded extension: cogs.reminders
+[2026-03-25 13:55:22] [INFO] kaal: Loaded extension: cogs.tickets
+[2026-03-25 13:55:22] [INFO] kaal: Loaded extension: cogs.utility
+[2026-03-25 13:55:22] [INFO] kaal: Loaded extension: cogs.welcome
+[2026-03-25 13:55:25] [INFO] kaal: Synced 31 application commands
+[2026-03-25 13:55:25] [INFO] kaal: Bot ready as Kaal™#1891 in 6 guild(s)
+[2026-03-25 13:59:29] [INFO] kaal: Shutdown requested by keyboard interrupt
+[2026-03-25 13:59:46] [INFO] kaal: Loaded extension: cogs.afk
+[2026-03-25 13:59:46] [INFO] kaal: Loaded extension: cogs.antinuke
+[2026-03-25 13:59:46] [INFO] kaal: Loaded extension: cogs.automod
+[2026-03-25 13:59:46] [INFO] kaal: Loaded extension: cogs.autoresponder
+[2026-03-25 13:59:47] [INFO] kaal: Loaded extension: cogs.economy
+[2026-03-25 13:59:47] [INFO] kaal: Loaded extension: cogs.fun
+[2026-03-25 13:59:47] [ERROR] kaal: Failed to load extension: cogs.giveaway
+Traceback (most recent call last):
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaway.py", line 20, in <module>
+    cursor.execute('''CREATE TABLE IF NOT EXISTS Giveaway (
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        guild_id INTEGER,
+                        ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+                        PRIMARY KEY (guild_id, message_id)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    )''')
+                    ^^^^^
+sqlite3.DatabaseError: file is not a database
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\kaal.py", line 518, in load_all_cogs
+    await self.load_extension(ext)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.giveaway' raised an error: DatabaseError: file is not a database
+[2026-03-25 13:59:47] [INFO] kaal: Loaded extension: cogs.giveaways
+[2026-03-25 13:59:47] [INFO] kaal: Loaded extension: cogs.help
+[2026-03-25 13:59:47] [INFO] kaal: Loaded extension: cogs.leveling
+[2026-03-25 13:59:47] [INFO] kaal: Loaded extension: cogs.logging_cog
+[2026-03-25 13:59:47] [INFO] kaal: Loaded extension: cogs.moderation
+[2026-03-25 13:59:48] [INFO] kaal: Loaded extension: cogs.music
+[2026-03-25 13:59:48] [INFO] kaal: Loaded extension: cogs.polls
+[2026-03-25 13:59:48] [INFO] kaal: Loaded extension: cogs.reaction_roles
+[2026-03-25 13:59:48] [INFO] kaal: Loaded extension: cogs.reminders
+[2026-03-25 13:59:48] [INFO] kaal: Loaded extension: cogs.tickets
+[2026-03-25 13:59:48] [INFO] kaal: Loaded extension: cogs.utility
+[2026-03-25 13:59:48] [INFO] kaal: Loaded extension: cogs.welcome
+[2026-03-25 13:59:53] [INFO] kaal: Synced 31 application commands
+[2026-03-25 13:59:53] [INFO] kaal: Bot ready as Kaal™#1891 in 6 guild(s)
+[2026-03-25 14:03:00] [INFO] kaal: Shutdown requested by keyboard interrupt
+[2026-03-25 14:03:20] [INFO] kaal: Loaded extension: cogs.afk
+[2026-03-25 14:03:20] [INFO] kaal: Loaded extension: cogs.antinuke
+[2026-03-25 14:03:20] [INFO] kaal: Loaded extension: cogs.automod
+[2026-03-25 14:03:20] [INFO] kaal: Loaded extension: cogs.autoresponder
+[2026-03-25 14:03:20] [INFO] kaal: Loaded extension: cogs.economy
+[2026-03-25 14:03:20] [INFO] kaal: Loaded extension: cogs.fun
+[2026-03-25 14:03:20] [ERROR] kaal: Failed to load extension: cogs.giveaways
+Traceback (most recent call last):
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 20, in <module>
+    cursor.execute('''CREATE TABLE IF NOT EXISTS Giveaway (
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        guild_id INTEGER,
+                        ^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+                        PRIMARY KEY (guild_id, message_id)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                    )''')
+                    ^^^^^
+sqlite3.DatabaseError: file is not a database
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\kaal.py", line 518, in load_all_cogs
+    await self.load_extension(ext)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.giveaways' raised an error: DatabaseError: file is not a database
+[2026-03-25 14:03:20] [INFO] kaal: Loaded extension: cogs.help
+[2026-03-25 14:03:20] [INFO] kaal: Loaded extension: cogs.leveling
+[2026-03-25 14:03:20] [INFO] kaal: Loaded extension: cogs.logging_cog
+[2026-03-25 14:03:20] [INFO] kaal: Loaded extension: cogs.moderation
+[2026-03-25 14:03:22] [INFO] kaal: Loaded extension: cogs.music
+[2026-03-25 14:03:22] [INFO] kaal: Loaded extension: cogs.polls
+[2026-03-25 14:03:22] [INFO] kaal: Loaded extension: cogs.reaction_roles
+[2026-03-25 14:03:22] [INFO] kaal: Loaded extension: cogs.reminders
+[2026-03-25 14:03:22] [INFO] kaal: Loaded extension: cogs.tickets
+[2026-03-25 14:03:22] [INFO] kaal: Loaded extension: cogs.utility
+[2026-03-25 14:03:22] [INFO] kaal: Loaded extension: cogs.welcome
+[2026-03-25 14:03:26] [INFO] kaal: Synced 30 application commands
+[2026-03-25 14:03:26] [INFO] kaal: Bot ready as Kaal™#1891 in 6 guild(s)
+[2026-03-25 14:08:07] [INFO] kaal: Shutdown requested by keyboard interrupt
+[2026-03-25 14:08:25] [INFO] kaal: Loaded extension: cogs.afk
+[2026-03-25 14:08:25] [INFO] kaal: Loaded extension: cogs.antinuke
+[2026-03-25 14:08:25] [INFO] kaal: Loaded extension: cogs.automod
+[2026-03-25 14:08:25] [INFO] kaal: Loaded extension: cogs.autoresponder
+[2026-03-25 14:08:25] [INFO] kaal: Loaded extension: cogs.economy
+[2026-03-25 14:08:25] [INFO] kaal: Loaded extension: cogs.fun
+[2026-03-25 14:08:25] [ERROR] kaal: Failed to load extension: cogs.giveaways
+Traceback (most recent call last):
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 23, in init_giveaway_db
+    cur.execute("""
+    ~~~~~~~~~~~^^^^
+        CREATE TABLE IF NOT EXISTS Giveaway (
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        )
+        ^
+    """)
+    ^^^^
+sqlite3.DatabaseError: file is not a database
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 59, in <module>
+    init_giveaway_db()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 40, in init_giveaway_db
+    os.remove(db_path)
+    ~~~~~~~~~^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'db\\giveaways.db'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\kaal.py", line 518, in load_all_cogs
+    await self.load_extension(ext)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.giveaways' raised an error: PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'db\\giveaways.db'
+[2026-03-25 14:08:25] [INFO] kaal: Loaded extension: cogs.help
+[2026-03-25 14:08:26] [INFO] kaal: Loaded extension: cogs.leveling
+[2026-03-25 14:08:26] [INFO] kaal: Loaded extension: cogs.logging_cog
+[2026-03-25 14:08:26] [INFO] kaal: Loaded extension: cogs.moderation
+[2026-03-25 14:08:28] [INFO] kaal: Loaded extension: cogs.music
+[2026-03-25 14:08:28] [INFO] kaal: Loaded extension: cogs.polls
+[2026-03-25 14:08:28] [INFO] kaal: Loaded extension: cogs.reaction_roles
+[2026-03-25 14:08:28] [INFO] kaal: Loaded extension: cogs.reminders
+[2026-03-25 14:08:28] [INFO] kaal: Loaded extension: cogs.tickets
+[2026-03-25 14:08:28] [INFO] kaal: Loaded extension: cogs.utility
+[2026-03-25 14:08:28] [INFO] kaal: Loaded extension: cogs.welcome
+[2026-03-25 14:08:32] [INFO] kaal: Synced 30 application commands
+[2026-03-25 14:08:32] [INFO] kaal: Bot ready as Kaal™#1891 in 6 guild(s)
+[2026-03-25 14:52:19] [INFO] kaal: Shutdown requested by keyboard interrupt
+[2026-03-25 14:52:38] [INFO] kaal: Loaded extension: cogs.afk
+[2026-03-25 14:52:38] [INFO] kaal: Loaded extension: cogs.antinuke
+[2026-03-25 14:52:38] [INFO] kaal: Loaded extension: cogs.automod
+[2026-03-25 14:52:38] [INFO] kaal: Loaded extension: cogs.autoresponder
+[2026-03-25 14:52:38] [INFO] kaal: Loaded extension: cogs.economy
+[2026-03-25 14:52:38] [INFO] kaal: Loaded extension: cogs.fun
+[2026-03-25 14:52:38] [ERROR] kaal: Failed to load extension: cogs.giveaways
+Traceback (most recent call last):
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 25, in init_giveaway_db
+    cur.execute("""
+    ~~~~~~~~~~~^^^^
+        CREATE TABLE IF NOT EXISTS Giveaway (
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        )
+        ^
+    """)
+    ^^^^
+sqlite3.DatabaseError: file is not a database
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 45, in <module>
+    init_giveaway_db()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 42, in init_giveaway_db
+    os.remove(db_path)
+    ~~~~~~~~~^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'db\\giveaways.db'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\kaal.py", line 518, in load_all_cogs
+    await self.load_extension(ext)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.giveaways' raised an error: PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'db\\giveaways.db'
+[2026-03-25 14:52:39] [INFO] kaal: Loaded extension: cogs.help
+[2026-03-25 14:52:39] [INFO] kaal: Loaded extension: cogs.leveling
+[2026-03-25 14:52:39] [INFO] kaal: Loaded extension: cogs.logging_cog
+[2026-03-25 14:52:39] [INFO] kaal: Loaded extension: cogs.moderation
+[2026-03-25 14:52:41] [INFO] kaal: Loaded extension: cogs.music
+[2026-03-25 14:52:41] [INFO] kaal: Loaded extension: cogs.polls
+[2026-03-25 14:52:41] [INFO] kaal: Loaded extension: cogs.reaction_roles
+[2026-03-25 14:52:41] [INFO] kaal: Loaded extension: cogs.reminders
+[2026-03-25 14:52:41] [INFO] kaal: Loaded extension: cogs.tickets
+[2026-03-25 14:52:41] [INFO] kaal: Loaded extension: cogs.utility
+[2026-03-25 14:52:41] [INFO] kaal: Loaded extension: cogs.welcome
+[2026-03-25 14:52:45] [INFO] kaal: Synced 30 application commands
+[2026-03-25 14:52:45] [INFO] kaal: Bot ready as Kaal™#1891 in 6 guild(s)
+[2026-03-25 14:54:21] [INFO] kaal: Shutdown requested by keyboard interrupt
+[2026-03-25 14:54:31] [INFO] kaal: Loaded extension: cogs.afk
+[2026-03-25 14:54:31] [INFO] kaal: Loaded extension: cogs.antinuke
+[2026-03-25 14:54:31] [INFO] kaal: Loaded extension: cogs.automod
+[2026-03-25 14:54:32] [INFO] kaal: Loaded extension: cogs.autoresponder
+[2026-03-25 14:54:32] [INFO] kaal: Loaded extension: cogs.economy
+[2026-03-25 14:54:32] [INFO] kaal: Loaded extension: cogs.fun
+[2026-03-25 14:54:32] [INFO] kaal: Loaded extension: cogs.giveaways
+[2026-03-25 14:54:32] [INFO] kaal: Loaded extension: cogs.help
+[2026-03-25 14:54:32] [INFO] kaal: Loaded extension: cogs.leveling
+[2026-03-25 14:54:32] [INFO] kaal: Loaded extension: cogs.logging_cog
+[2026-03-25 14:54:32] [INFO] kaal: Loaded extension: cogs.moderation
+[2026-03-25 14:54:33] [INFO] kaal: Loaded extension: cogs.music
+[2026-03-25 14:54:33] [INFO] kaal: Loaded extension: cogs.polls
+[2026-03-25 14:54:33] [INFO] kaal: Loaded extension: cogs.reaction_roles
+[2026-03-25 14:54:33] [INFO] kaal: Loaded extension: cogs.reminders
+[2026-03-25 14:54:33] [INFO] kaal: Loaded extension: cogs.tickets
+[2026-03-25 14:54:33] [INFO] kaal: Loaded extension: cogs.utility
+[2026-03-25 14:54:33] [INFO] kaal: Loaded extension: cogs.welcome
+[2026-03-25 14:54:38] [INFO] kaal: Synced 31 application commands
+[2026-03-25 14:54:38] [INFO] kaal: Bot ready as Kaal™#1891 in 6 guild(s)
+[2026-03-25 14:56:49] [INFO] kaal: Shutdown requested by keyboard interrupt
+[2026-03-25 14:56:59] [INFO] kaal: Loaded extension: cogs.afk
+[2026-03-25 14:56:59] [INFO] kaal: Loaded extension: cogs.antinuke
+[2026-03-25 14:56:59] [INFO] kaal: Loaded extension: cogs.automod
+[2026-03-25 14:56:59] [INFO] kaal: Loaded extension: cogs.autoresponder
+[2026-03-25 14:56:59] [INFO] kaal: Loaded extension: cogs.economy
+[2026-03-25 14:56:59] [INFO] kaal: Loaded extension: cogs.fun
+[2026-03-25 14:56:59] [ERROR] kaal: Failed to load extension: cogs.giveaways
+Traceback (most recent call last):
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "<frozen importlib._bootstrap_external>", line 755, in exec_module
+  File "<frozen importlib._bootstrap_external>", line 893, in get_code
+  File "<frozen importlib._bootstrap_external>", line 823, in source_to_code
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 109
+    self.connection = await aiosqlite.connect(db_path)
+    ^^^^
+IndentationError: expected an indented block after function definition on line 108
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\kaal.py", line 518, in load_all_cogs
+    await self.load_extension(ext)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.giveaways' raised an error: IndentationError: expected an indented block after function definition on line 108 (giveaways.py, line 109)
+[2026-03-25 14:56:59] [INFO] kaal: Loaded extension: cogs.help
+[2026-03-25 14:56:59] [INFO] kaal: Loaded extension: cogs.leveling
+[2026-03-25 14:56:59] [INFO] kaal: Loaded extension: cogs.logging_cog
+[2026-03-25 14:56:59] [INFO] kaal: Loaded extension: cogs.moderation
+[2026-03-25 14:57:02] [INFO] kaal: Loaded extension: cogs.music
+[2026-03-25 14:57:02] [INFO] kaal: Loaded extension: cogs.polls
+[2026-03-25 14:57:02] [INFO] kaal: Loaded extension: cogs.reaction_roles
+[2026-03-25 14:57:02] [INFO] kaal: Loaded extension: cogs.reminders
+[2026-03-25 14:57:02] [INFO] kaal: Loaded extension: cogs.tickets
+[2026-03-25 14:57:02] [INFO] kaal: Loaded extension: cogs.utility
+[2026-03-25 14:57:02] [INFO] kaal: Loaded extension: cogs.welcome
+[2026-03-25 14:57:06] [INFO] kaal: Synced 30 application commands
+[2026-03-25 14:57:06] [INFO] kaal: Bot ready as Kaal™#1891 in 6 guild(s)
+[2026-03-25 14:58:18] [INFO] kaal: Shutdown requested by keyboard interrupt
+[2026-03-25 14:58:30] [INFO] kaal: Loaded extension: cogs.afk
+[2026-03-25 14:58:30] [INFO] kaal: Loaded extension: cogs.antinuke
+[2026-03-25 14:58:30] [INFO] kaal: Loaded extension: cogs.automod
+[2026-03-25 14:58:30] [INFO] kaal: Loaded extension: cogs.autoresponder
+[2026-03-25 14:58:30] [INFO] kaal: Loaded extension: cogs.economy
+[2026-03-25 14:58:30] [INFO] kaal: Loaded extension: cogs.fun
+[2026-03-25 14:58:30] [INFO] kaal: Loaded extension: cogs.giveaways
+[2026-03-25 14:58:30] [INFO] kaal: Loaded extension: cogs.help
+[2026-03-25 14:58:30] [INFO] kaal: Loaded extension: cogs.leveling
+[2026-03-25 14:58:30] [INFO] kaal: Loaded extension: cogs.logging_cog
+[2026-03-25 14:58:30] [INFO] kaal: Loaded extension: cogs.moderation
+[2026-03-25 14:58:32] [INFO] kaal: Loaded extension: cogs.music
+[2026-03-25 14:58:32] [INFO] kaal: Loaded extension: cogs.polls
+[2026-03-25 14:58:32] [INFO] kaal: Loaded extension: cogs.reaction_roles
+[2026-03-25 14:58:32] [INFO] kaal: Loaded extension: cogs.reminders
+[2026-03-25 14:58:32] [INFO] kaal: Loaded extension: cogs.tickets
+[2026-03-25 14:58:32] [INFO] kaal: Loaded extension: cogs.utility
+[2026-03-25 14:58:32] [INFO] kaal: Loaded extension: cogs.welcome
+[2026-03-25 14:58:36] [INFO] kaal: Synced 31 application commands
+[2026-03-25 14:58:36] [INFO] kaal: Bot ready as Kaal™#1891 in 6 guild(s)
+[2026-03-25 14:59:35] [INFO] kaal: Shutdown requested by keyboard interrupt
+[2026-03-25 14:59:46] [INFO] kaal: Loaded extension: cogs.afk
+[2026-03-25 14:59:46] [INFO] kaal: Loaded extension: cogs.antinuke
+[2026-03-25 14:59:46] [INFO] kaal: Loaded extension: cogs.automod
+[2026-03-25 14:59:46] [INFO] kaal: Loaded extension: cogs.autoresponder
+[2026-03-25 14:59:46] [INFO] kaal: Loaded extension: cogs.economy
+[2026-03-25 14:59:46] [INFO] kaal: Loaded extension: cogs.fun
+[2026-03-25 14:59:46] [ERROR] kaal: Failed to load extension: cogs.giveaways
+Traceback (most recent call last):
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 83, in <module>
+    class Giveaway(commands.Cog):
+    ...<381 lines>...
+            await ctx.send(embed=embed)
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 177, in Giveaway
+    @blacklist_check()
+     ^^^^^^^^^^^^^^^
+NameError: name 'blacklist_check' is not defined
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\kaal.py", line 518, in load_all_cogs
+    await self.load_extension(ext)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.giveaways' raised an error: NameError: name 'blacklist_check' is not defined
+[2026-03-25 14:59:46] [INFO] kaal: Loaded extension: cogs.help
+[2026-03-25 14:59:46] [INFO] kaal: Loaded extension: cogs.leveling
+[2026-03-25 14:59:46] [INFO] kaal: Loaded extension: cogs.logging_cog
+[2026-03-25 14:59:46] [INFO] kaal: Loaded extension: cogs.moderation
+[2026-03-25 14:59:49] [INFO] kaal: Loaded extension: cogs.music
+[2026-03-25 14:59:50] [INFO] kaal: Loaded extension: cogs.polls
+[2026-03-25 14:59:50] [INFO] kaal: Loaded extension: cogs.reaction_roles
+[2026-03-25 14:59:50] [INFO] kaal: Loaded extension: cogs.reminders
+[2026-03-25 14:59:50] [INFO] kaal: Loaded extension: cogs.tickets
+[2026-03-25 14:59:50] [INFO] kaal: Loaded extension: cogs.utility
+[2026-03-25 14:59:50] [INFO] kaal: Loaded extension: cogs.welcome
+[2026-03-25 14:59:54] [INFO] kaal: Synced 30 application commands
+[2026-03-25 14:59:55] [INFO] kaal: Bot ready as Kaal™#1891 in 6 guild(s)
+[2026-03-25 15:00:13] [INFO] kaal: Shutdown requested by keyboard interrupt
+[2026-03-25 15:00:29] [INFO] kaal: Loaded extension: cogs.afk
+[2026-03-25 15:00:29] [INFO] kaal: Loaded extension: cogs.antinuke
+[2026-03-25 15:00:30] [INFO] kaal: Loaded extension: cogs.automod
+[2026-03-25 15:00:30] [INFO] kaal: Loaded extension: cogs.autoresponder
+[2026-03-25 15:00:30] [INFO] kaal: Loaded extension: cogs.economy
+[2026-03-25 15:00:30] [INFO] kaal: Loaded extension: cogs.fun
+[2026-03-25 15:00:30] [ERROR] kaal: Failed to load extension: cogs.giveaways
+Traceback (most recent call last):
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 57, in <module>
+    class Giveaway(commands.Cog):
+    ...<381 lines>...
+            await ctx.send(embed=embed)
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 151, in Giveaway
+    @blacklist_check()
+     ^^^^^^^^^^^^^^^
+NameError: name 'blacklist_check' is not defined
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\kaal.py", line 518, in load_all_cogs
+    await self.load_extension(ext)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.giveaways' raised an error: NameError: name 'blacklist_check' is not defined
+[2026-03-25 15:00:30] [INFO] kaal: Loaded extension: cogs.help
+[2026-03-25 15:00:30] [INFO] kaal: Loaded extension: cogs.leveling
+[2026-03-25 15:00:30] [INFO] kaal: Loaded extension: cogs.logging_cog
+[2026-03-25 15:00:30] [INFO] kaal: Loaded extension: cogs.moderation
+[2026-03-25 15:00:32] [INFO] kaal: Loaded extension: cogs.music
+[2026-03-25 15:00:32] [INFO] kaal: Loaded extension: cogs.polls
+[2026-03-25 15:00:32] [INFO] kaal: Loaded extension: cogs.reaction_roles
+[2026-03-25 15:00:32] [INFO] kaal: Loaded extension: cogs.reminders
+[2026-03-25 15:00:32] [INFO] kaal: Loaded extension: cogs.tickets
+[2026-03-25 15:00:32] [INFO] kaal: Loaded extension: cogs.utility
+[2026-03-25 15:00:32] [INFO] kaal: Loaded extension: cogs.welcome
+[2026-03-25 15:00:38] [INFO] kaal: Synced 30 application commands
+[2026-03-25 15:00:39] [INFO] kaal: Bot ready as Kaal™#1891 in 6 guild(s)
+[2026-03-25 15:00:51] [INFO] kaal: Shutdown requested by keyboard interrupt
+[2026-03-25 15:01:00] [INFO] kaal: Loaded extension: cogs.afk
+[2026-03-25 15:01:00] [INFO] kaal: Loaded extension: cogs.antinuke
+[2026-03-25 15:01:00] [INFO] kaal: Loaded extension: cogs.automod
+[2026-03-25 15:01:00] [INFO] kaal: Loaded extension: cogs.autoresponder
+[2026-03-25 15:01:00] [INFO] kaal: Loaded extension: cogs.economy
+[2026-03-25 15:01:00] [INFO] kaal: Loaded extension: cogs.fun
+[2026-03-25 15:01:00] [ERROR] kaal: Failed to load extension: cogs.giveaways
+Traceback (most recent call last):
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 962, in _load_from_module_spec
+    spec.loader.exec_module(lib)  # type: ignore
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "<frozen importlib._bootstrap_external>", line 759, in exec_module
+  File "<frozen importlib._bootstrap>", line 491, in _call_with_frames_removed
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 57, in <module>
+    class Giveaway(commands.Cog):
+    ...<381 lines>...
+            await ctx.send(embed=embed)
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\cogs\giveaways.py", line 151, in Giveaway
+    @blacklist_check()
+     ^^^^^^^^^^^^^^^
+NameError: name 'blacklist_check' is not defined
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\shiva\OneDrive\Desktop\kaal_bot_v7\kaal.py", line 518, in load_all_cogs
+    await self.load_extension(ext)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 1040, in load_extension
+    await self._load_from_module_spec(spec, name)
+  File "C:\Users\shiva\AppData\Roaming\Python\Python314\site-packages\discord\ext\commands\bot.py", line 965, in _load_from_module_spec
+    raise errors.ExtensionFailed(key, e) from e
+discord.ext.commands.errors.ExtensionFailed: Extension 'cogs.giveaways' raised an error: NameError: name 'blacklist_check' is not defined
+[2026-03-25 15:01:00] [INFO] kaal: Loaded extension: cogs.help
+[2026-03-25 15:01:00] [INFO] kaal: Loaded extension: cogs.leveling
+[2026-03-25 15:01:00] [INFO] kaal: Loaded extension: cogs.logging_cog
+[2026-03-25 15:01:00] [INFO] kaal: Loaded extension: cogs.moderation
+[2026-03-25 15:01:01] [INFO] kaal: Loaded extension: cogs.music
+[2026-03-25 15:01:01] [INFO] kaal: Loaded extension: cogs.polls
+[2026-03-25 15:01:01] [INFO] kaal: Loaded extension: cogs.reaction_roles
+[2026-03-25 15:01:01] [INFO] kaal: Loaded extension: cogs.reminders
+[2026-03-25 15:01:01] [INFO] kaal: Loaded extension: cogs.tickets
+[2026-03-25 15:01:01] [INFO] kaal: Loaded extension: cogs.utility
+[2026-03-25 15:01:01] [INFO] kaal: Loaded extension: cogs.welcome
+[2026-03-25 15:01:38] [INFO] kaal: Synced 30 application commands
+[2026-03-25 15:01:38] [INFO] kaal: Bot ready as Kaal™#1891 in 6 guild(s)
+[2026-03-25 15:15:14] [INFO] kaal: Shutdown requested by keyboard interrupt
+[2026-03-25 15:15:29] [INFO] kaal: Loaded extension: cogs.afk
+[2026-03-25 15:15:29] [INFO] kaal: Loaded extension: cogs.antinuke
+[2026-03-25 15:15:29] [INFO] kaal: Loaded extension: cogs.automod
+[2026-03-25 15:15:29] [INFO] kaal: Loaded extension: cogs.autoresponder
+[2026-03-25 15:15:29] [INFO] kaal: Loaded extension: cogs.economy
+[2026-03-25 15:15:29] [INFO] kaal: Loaded extension: cogs.fun
+[2026-03-25 15:15:29] [INFO] kaal: Loaded extension: cogs.giveaways
+[2026-03-25 15:15:29] [INFO] kaal: Loaded extension: cogs.help
+[2026-03-25 15:15:29] [INFO] kaal: Loaded extension: cogs.leveling
+[2026-03-25 15:15:29] [INFO] kaal: Loaded extension: cogs.logging_cog
+[2026-03-25 15:15:29] [INFO] kaal: Loaded extension: cogs.moderation
+[2026-03-25 15:15:31] [INFO] kaal: Loaded extension: cogs.music
+[2026-03-25 15:15:31] [INFO] kaal: Loaded extension: cogs.polls
+[2026-03-25 15:15:31] [INFO] kaal: Loaded extension: cogs.reaction_roles
+[2026-03-25 15:15:31] [INFO] kaal: Loaded extension: cogs.reminders
+[2026-03-25 15:15:31] [INFO] kaal: Loaded extension: cogs.tickets
+[2026-03-25 15:15:31] [INFO] kaal: Loaded extension: cogs.utility
+[2026-03-25 15:15:31] [INFO] kaal: Loaded extension: cogs.welcome
+[2026-03-25 15:15:35] [INFO] kaal: Synced 31 application commands
+[2026-03-25 15:15:36] [INFO] kaal: Bot ready as Kaal™#1891 in 6 guild(s)
